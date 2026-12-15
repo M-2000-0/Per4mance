@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#11110f" />
+    <title>Creator codes — PER4MANCE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/admin.css" />
+    <script src="/admin.js" defer></script>
+  </head>
+  <body class="admin-page">
+    <header class="site-header">
+      <a class="wordmark" href="/">PER<span>4</span>MANCE</a>
+      <a class="admin-back-link" href="/">Back to storefront <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main class="admin-main">
+      <section class="admin-login" id="login-view" hidden>
+        <p class="eyebrow"><span class="eyebrow-line"></span> PRIVATE WORKSPACE</p>
+        <h1>Creator codes.</h1>
+        <p class="admin-intro">Create Stripe-backed offers and review attributed orders.</p>
+        <form id="login-form" class="admin-panel">
+          <label for="admin-username">Admin username</label>
+          <input id="admin-username" name="username" autocomplete="username" required />
+          <label for="admin-password">Password</label>
+          <input id="admin-password" name="password" type="password" autocomplete="current-password" required />
+          <p class="admin-message" id="login-message" role="status"></p>
+          <button class="admin-primary-button" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+
+      <section class="admin-setup" id="setup-view" hidden>
+        <p class="eyebrow"><span class="eyebrow-line"></span> ADMIN SETUP NEEDED</p>
+        <h1>Secure the workspace.</h1>
+        <p>Add <code>ADMIN_USERNAME</code>, a unique <code>ADMIN_PASSWORD</code> (16+ characters), and a random <code>ADMIN_SESSION_SECRET</code> (32+ characters) to your server environment, then restart the app.</p>
+        <p>Configure Stripe test keys and Price IDs before creating live offers.</p>
+      </section>
+
+      <section class="admin-dashboard" id="dashboard-view" hidden>
+        <div class="admin-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> PARTNER PROGRAM</p>
+            <h1>Creator codes.</h1>
+            <p class="admin-intro">Create a follower offer, track credited sales, and record payouts.</p>
+          </div>
+          <button class="admin-logout" id="logout-button" type="button">Sign out</button>
+        </div>
+
+        <div class="admin-notice">
+          <strong>Commission policy:</strong> creator commission is calculated on product subtotal after discounts, before shipping and tax. This dashboard tracks commissions; creators are paid manually outside the site. Refunds and chargebacks need manual reconciliation.
+        </div>
+
+        <section class="admin-panel">
+          <div class="admin-section-heading">
+            <div><p class="eyebrow">01 / STRIPE PROMOTION</p><h2>Create a creator offer</h2></div>
+            <span>One-time follower discount</span>
+          </div>
+          <form id="creator-form" class="creator-form">
+            <label>
+              Creator name
+              <input name="name" maxlength="80" placeholder="Jordan Lee" required />
+            </label>
+            <label>
+              Public code
+              <input name="code" maxlength="20" pattern="[A-Za-z0-9]{3,20}" placeholder="JORDAN15" required />
+              <span class="field-help">3–20 letters or numbers. Unique per creator.</span>
+            </label>
+            <label>
+              Follower discount (%)
+              <input name="discountPercent" type="number" min="1" max="50" value="15" required />
+            </label>
+            <label>
+              Creator commission (%)
+              <input name="commissionPercent" type="number" min="1" max="50" value="10" required />
+            </label>
+            <label>
+              Redemption cap
+              <input name="maxRedemptions" type="number" min="1" max="100000" placeholder="No limit" />
+              <span class="field-help">Optional maximum uses for the offer.</span>
+            </label>
+            <div class="creator-form-actions">
+              <p class="admin-message" id="creator-message" role="status"></p>
+              <button class="admin-primary-button" type="submit">Create Stripe code <span aria-hidden="true">↗</span></button>
+            </div>
+          </form>
+        </section>
+
+        <section class="admin-panel">
+          <div class="admin-section-heading">
+            <div><p class="eyebrow">02 / ACTIVE PARTNERS</p><h2>Influencer codes</h2></div>
+            <button class="admin-secondary-button" id="refresh-button" type="button">Refresh data</button>
+          </div>
+          <div class="admin-table-wrap">
+            <table>
+              <thead><tr><th>Creator / code</th><th>Follower offer</th><th>Attributed orders</th><th>Pending payout</th><th>Paid out</th><th>Status</th><th></th></tr></thead>
+              <tbody id="influencer-rows"></tbody>
+            </table>
+          </div>
+          <p class="empty-state" id="influencer-empty" hidden>No creator codes yet. Create your first Stripe promotion above.</p>
+        </section>
+
+        <section class="admin-panel">
+          <div class="admin-section-heading">
+            <div><p class="eyebrow">03 / SALES ATTRIBUTION</p><h2>Commission ledger</h2></div>
+            <span>Last 250 paid orders</span>
+          </div>
+          <div class="admin-table-wrap">
+            <table>
+              <thead><tr><th>Date</th><th>Creator / code</th><th>Product subtotal</th><th>Discount</th><th>Commission</th><th>Status</th><th></th></tr></thead>
+              <tbody id="commission-rows"></tbody>
+            </table>
+          </div>
+          <p class="empty-state" id="commission-empty" hidden>Attributed paid orders will appear after the Stripe webhook is configured.</p>
+        </section>
+      </section>
+    </main>
+    <footer class="admin-footer"><span>PER4MANCE / CREATOR OPERATIONS</span><span>SECURE CHECKOUT BY STRIPE</span></footer>
+  </body>
+</html>
