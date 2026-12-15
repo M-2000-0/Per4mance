@@ -23,7 +23,8 @@ button { cursor: pointer; }
 .announcement a { text-decoration: underline; text-underline-offset: 3px; }
 .announcement-note { font-weight: 500; letter-spacing: .03em; }
 .site-header { height: 75px; padding: 0 4.5%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); position: relative; z-index: 4; background: var(--paper); }
-.wordmark { font-family: var(--display); font-size: 18px; font-weight: 800; letter-spacing: -.08em; }
+.wordmark { font-family: var(--display); font-size: 18px; font-weight: 800; letter-spacing: -.08em; display: inline-flex; align-items: center; }
+.wordmark img.site-logo { height: 36px; width: auto; display: block; }
 .wordmark span, .package-brand span, .closing-mark span, .footer-wordmark span { color: var(--electric-blue); }
 .main-nav { display: flex; gap: 38px; margin-left: 60px; color: #c4c0b6; font-size: 12px; }
 .main-nav a, .site-footer nav a { transition: color .2s ease; }
@@ -206,6 +207,7 @@ body.cart-open { overflow: hidden; }
   .announcement-note { display: none; }
   .site-header { height: 63px; padding: 0 5%; }
   .wordmark { font-size: 16px; }
+  .wordmark img.site-logo { height: 28px; }
   .main-nav { position: absolute; top: 63px; left: 0; right: 0; margin: 0; padding: 13px 5%; justify-content: center; gap: 22px; border-bottom: 1px solid var(--line); background: var(--paper); font-size: 10px; }
   .hero { display: flex; flex-direction: column; padding: 0 6%; }
   .hero-copy { padding: 67px 0 10px; }
