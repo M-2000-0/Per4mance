@@ -31,6 +31,12 @@ const productPrices = {
   original: process.env.STRIPE_PRICE_ORIGINAL,
   mocha: process.env.STRIPE_PRICE_MOCHA,
   vanilla: process.env.STRIPE_PRICE_VANILLA,
+  // Future (uncomment + set env vars when Stripe prices exist):
+  // water_bottle: process.env.STRIPE_PRICE_WATER_BOTTLE,
+  // minimal_gear: process.env.STRIPE_PRICE_MINIMAL_GEAR,
+  // hoodie: process.env.STRIPE_PRICE_HOODIE,
+  // tumbler: process.env.STRIPE_PRICE_TUMBLER,
+  // sticker_pack: process.env.STRIPE_PRICE_STICKER_PACK,
 };
 
 function getStripe() {

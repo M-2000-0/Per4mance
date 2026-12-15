@@ -2,6 +2,9 @@ const products = {
   original: { name: "Original Blend", price: 32, style: "package-dark" },
   mocha: { name: "Mocha Blend", price: 34, style: "package-mocha" },
   vanilla: { name: "Vanilla Blend", price: 34, style: "package-vanilla" },
+  // Future products (enable when Stripe prices + pages ready):
+  // water_bottle: { name: "PER4MANCE Water Bottle", price: 0, style: "package-dark" },
+  // minimal_gear: { name: "Minimal Essentials", price: 0, style: "package-dark" },
 };
 
 const cartKey = "per4mance-cart";
