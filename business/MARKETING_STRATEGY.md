@@ -74,3 +74,25 @@ Never set a discount and commission independently of the margin. Review stacked 
 - Obtain permission for creator content, name, likeness, and paid usage; define term, platforms, edits, and whitelisting.
 - Keep personal data minimal and restrict access to order/creator records.
 - No marketing system should fabricate scarcity, reviews, customer testimonials, or stock status.
+
+## Discount codes and social gifting strategy
+
+Use the built-in influencer/admin code system (Stripe-backed promotion codes) for all public codes so usage, discounts, and attribution are trackable. Do not distribute untracked coupon links outside this system.
+
+### Code types (recommended)
+- **Creator/affiliate codes:** discount percent set per partner plus optional commission; create in `/admin` with caps and active/inactive controls.
+- **Social gift codes:** short-lived, capped codes gifted on our own social channels (giveaways, comment-to-enter, story drops). Treat as marketing spend: set discount percent, max redemptions, and deactivate in admin when the campaign ends.
+- **Service recovery codes:** limited, manual codes for support issues only; log reason and owner.
+
+### How we gift codes on social media (playbook)
+- **Channels:** Instagram/Facebook Stories and posts, X, bio links, and opted-in email. Always link to the real Shop/product page.
+- **Messaging:** state discount clearly (example: "10% off with code PER4MANCE10"), state real limits (example: "first 50 redemptions"), and avoid fake urgency. If limited, the cap must be real.
+- **Issuance:** create the code in `/admin` before posting. Use brand-safe codes. Set `max redemptions` for giveaways.
+- **Rules:** follow system behavior (no assumed stacking unless enabled and margin-safe). Disclose sponsored/partner content when required.
+- **Tracking:** review redemptions in admin/Stripe, compute discount cost and contribution margin per campaign, and retire leaking or poor-performing codes.
+
+### Guardrails
+- Never set discounts or commissions without margin checks (payment fees, fulfillment/shipping impact, discount, commission, expected returns/support).
+- No fabricated scarcity or fake testimonials.
+- Marketing opt-in must be separate from checkout; giveaways must not auto-enroll without consent.
+- Keep a simple log: code, channel, post date, cap, discount percent, owner, outcomes.
