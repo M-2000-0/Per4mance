@@ -62,6 +62,7 @@ h1, h2, h3, p { margin-top: 0; }
 .package-rule { width: 100%; height: 1px; margin: 9px 0 13px; background: #d1cfb84b; }
 .package-name { font-family: var(--display); font-size: 25px; font-weight: 700; letter-spacing: -.06em; line-height: .94; }
 .package-flavor { margin-top: 13px; color: var(--electric-blue); font-size: 7px; letter-spacing: .12em; }
+.package.package-dark .package-flavor { color: #4B4C4D; }
 .package-bottom { display: flex; justify-content: space-between; margin-top: auto; padding-top: 16px; border-top: 1px solid #d1cfb84b; font-size: 5px; letter-spacing: .08em; }
 .package-hero { width: 210px; height: 315px; padding: 0 23px 19px; }
 .package-hero .package-top { margin-left: -23px; margin-right: -23px; height: 18px; margin-bottom: 25px; }
@@ -85,7 +86,7 @@ h1, h2, h3, p { margin-top: 0; }
 .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .product-card { min-width: 0; }
 .product-visual { position: relative; height: clamp(290px, 34vw, 430px); display: grid; place-items: center; overflow: hidden; }
-.visual-original { background: radial-gradient(ellipse at 48% 49%, #264bb0 0, #1d2c53 30%, #1d1e20 72%); }
+.visual-original { background: radial-gradient(ellipse at 48% 49%, #6b6c6d 0, #4B4C4D 30%, #2f3031 72%); }
 .visual-mocha { background: radial-gradient(ellipse at 48% 49%, #227eaa 0, #203b5a 34%, #1b1d22 76%); }
 .visual-vanilla { background: radial-gradient(ellipse at 48% 49%, #687b9d 0, #333c4b 34%, #222326 76%); }
 .product-visual::before { content: ""; position: absolute; width: 66%; aspect-ratio: 1; border: 1px solid #ffffff1a; border-radius: 50%; box-shadow: 0 0 0 24px #ffffff05, 0 0 0 48px #ffffff04; }
@@ -118,7 +119,7 @@ h1, h2, h3, p { margin-top: 0; }
 .manifesto-sun { position: absolute; width: 290px; height: 290px; left: 50%; top: 48%; transform: translate(-50%,-50%); border-radius: 50%; background: radial-gradient(circle at 35% 35%,#d7fbff,#50e6ff 46%,#2366bd); opacity: .86; box-shadow: 0 0 110px #50e6ff24; }
 .manifesto-coffee { position: absolute; left: 50%; top: 54%; width: 118px; height: 165px; transform: translate(-50%,-50%) rotate(9deg); border-radius: 2px 2px 5px 5px; background: linear-gradient(100deg,#18191e,#343641 56%,#1d1e23); box-shadow: 18px 22px 40px #090a08a6; }
 .manifesto-coffee::before { content: "PER4MANCE\A ─────\A COFFEE\A PROTEIN"; white-space: pre; position: absolute; top: 28px; left: 13px; font: 700 12px/1.3 var(--display); letter-spacing: -.05em; }
-.manifesto-coffee::after { content: "ORIGINAL BLEND"; position: absolute; left: 13px; bottom: 24px; color: var(--electric-blue); font-size: 6px; letter-spacing: .1em; }
+.manifesto-coffee::after { content: "ORIGINAL BLEND"; position: absolute; left: 13px; bottom: 24px; color: #4B4C4D; font-size: 6px; letter-spacing: .1em; }
 .image-stamp { position: absolute; top: 17%; left: 12%; color: #d7d4c7; font-size: 8px; line-height: 1.6; letter-spacing: .16em; }
 .image-coordinate { position: absolute; left: 7%; bottom: 7%; color: #9b998d; font-size: 7px; letter-spacing: .1em; }
 .manifesto-copy { align-self: center; padding: 75px 11%; position: relative; }
